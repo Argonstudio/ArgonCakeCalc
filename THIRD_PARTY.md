@@ -1,11 +1,15 @@
 # Third-party notices
 
+## Application code license
+
+The ArgonCakeCalc application code is governed by the **ArgonCakeCalc Commercial Source-Available License** reproduced in [LICENSE](LICENSE). This file does not grant a separate GPL-3.0-only license to the application code. The predecessor CakeCalc carried an MIT notice; that historical notice is retained in `docs/HISTORICAL-MIT.txt`, and previously granted rights are not revoked.
+
 ## PDF Latin/Cyrillic font
 
 `assets/pdf-font.js` contains CakeCalc Sans, a renamed subset of Liberation Sans.
 SIL Open Font License 1.1. The original copyright, license and reserved-font-name
 notices are included in the asset and in `docs/FONT-LICENSE.txt`.
-The GPL license for application code does not replace the font's OFL license.
+The application's license does not replace the font's OFL license.
 
 ## PDF Chinese/Japanese font
 
@@ -26,10 +30,3 @@ ingredient, price or user database was sent to a translation service.
 All committed catalogs are bundled locally. Running, rebuilding and testing the
 release do not need any translation service or API. Native-speaker review is
 welcome; the translations are not professionally certified.
-
-## Earlier project name
-
-The predecessor CakeCalc carried an MIT notice. That historical notice is
-retained in `docs/HISTORICAL-MIT.txt`; previously granted rights are not revoked.
-The current application code is released as GPL-3.0-only with the permitted
-attribution-preservation term in `ADDITIONAL_TERMS.md`.

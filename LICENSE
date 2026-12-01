@@ -1,9 +1,10 @@
 ARGONCAKECALC COMMERCIAL SOURCE-AVAILABLE LICENSE
-Version 1.0 — 2026-10-31
+Version 1.1 — 2026-12-01
 
 Copyright (C) 2026 Ivan Voitkov
 Author website: https://argon-studio.ru/
 Project repository: https://github.com/Argonstudio/ArgonCakeCalc
+Current payment page: https://app.lava.top/products/fb5da3ad-1643-4d75-94ee-6698831ec056
 
 This license applies to the ArgonCakeCalc application code and documentation
 created for this project. Third-party components, including bundled fonts, are
@@ -16,9 +17,10 @@ build, documentation, tests and other files identified as part of this project.
 “Licensor” means Ivan Voitkov, unless a written notice in the repository names
 another copyright holder for a specific component.
 “Licensee” means the person or organization that receives a valid license.
-“License Fee” means a payment of at least the equivalent of 1 USD, or a higher
+“License Fee” means a payment of at least the equivalent of 5 USD, or a higher
 amount chosen by the payer, made through the official payment page identified in
-the project documentation or shop page.
+the project documentation or shop page. The payment page currently hosted by
+Lava.top is listed above and in the project README.
 
 2. License grant
 
@@ -68,27 +70,30 @@ Before payment, the Licensee may use the full Software free of charge for one
 not required to download or open it during the evaluation period. After the
 trial, continued personal or internal business use requires a paid license.
 
-The payer chooses the License Fee, starting at the equivalent of 1 USD, and
-confirms the amount before completing the payment. Because the Software and its
-full functionality are available before payment, payment is an intentional
-license decision made after evaluation. A payment of any amount selected by the
-payer, including an amount higher than the payer later expected, is not treated
-as an accidental payment solely because the payer changed their mind.
+The payer chooses the License Fee, starting at the equivalent of 5 USD, and
+confirms the amount before completing the payment. The checkout page may show
+the amount in another currency. The amount displayed by the payment provider
+and its applicable terms govern the payment. Because the Software and its full
+functionality are available before payment, payment is an intentional license
+decision made after evaluation. A payment of any amount selected by the payer,
+including an amount higher than the payer later expected, is not treated as an
+accidental payment solely because the payer changed their mind.
 
 Once payment is successfully completed, the non-exclusive license is deemed
 granted immediately. No activation key, account approval or additional delivery
 is required. The current payment link and seller information are published in
-the README and on the shop page. A payment receipt or provider confirmation is
-evidence of the License Fee; it does not replace this license or any mandatory
-rights.
+the README and on the shop page. A receipt or payment-provider confirmation,
+including its transaction/reference number, is evidence of the License Fee; it
+does not replace this license or any mandatory rights.
 
 The License Fee is not refundable solely because the Licensee changed their
 mind, selected a larger amount or no longer wants to use the Software. A claim
 may be sent to voit.ne@gmail.com for a duplicate charge, a payment-system
 technical error, or another case where a refund is required by applicable law.
-The request should include the payment date, amount, payer e-mail and Robokassa
-transaction ID. Nothing in this license excludes rights that cannot lawfully be
-excluded or limits the payment provider's mandatory procedures.
+The request should include the payment date, amount, payer e-mail and the
+transaction or payment reference supplied by the payment provider. Nothing in
+this license excludes rights that cannot lawfully be excluded or limits the
+payment provider's mandatory procedures.
 
 6. Termination
 
@@ -113,8 +118,8 @@ Mandatory statutory rights remain unaffected.
 
 8. Changes and future versions
 
-The Licensor may publish newer versions of this license for future releases.
-A release is governed by the license file distributed with that release unless
+The Licensor may publish newer versions of this license for future releases. A
+release is governed by the license file distributed with that release unless
 it expressly says otherwise.
 
 9. Acceptance
@@ -128,4 +133,4 @@ distribute the Software.
 
 This document is a software license template for this project, not legal advice.
 Before commercial launch, verify the public offer, tax wording, payment flow
-and mandatory consumer protections with a qualified Russian lawyer.
+and mandatory consumer protections with a qualified lawyer.

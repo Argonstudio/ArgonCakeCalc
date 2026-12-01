@@ -4,14 +4,12 @@
 
 **Know your real cost before you quote a price to a customer.**
 
-> **Live demo:** [https://argonstudio.github.io/ArgonCakeCalc/](https://argonstudio.github.io/ArgonCakeCalc/)  
-> **License payment:** https://app.lava.top/products/fb5da3ad-1643-4d75-94ee-6698831ec056
+> **Live demo:** [ArgonCakeCalc](https://argonstudio.github.io/ArgonCakeCalc/)
+> **License payment:** [Lava.top](https://app.lava.top/products/fb5da3ad-1643-4d75-94ee-6698831ec056)
 
 ArgonCakeCalc is a costing tool for confectioners. Create recipes, maintain ingredient and supply lists, assemble finished products — including multi-tier cakes with a visual preview — and calculate costs and profit as you work. Export recipes and finished products to PDF.
 
-You choose the license price. The minimum price for a perpetual license is **$5 (equivalent to €4.59, NOK 49.20, CNY 33.32 or JPY 798 at current exchange rates)**. You can download and test the full application before paying. See [License, trial and payment](#license-trial-and-payment).
-
-The local-currency equivalents in parentheses are based on reference rates checked on 3 November 2026. The payment provider may show a different amount because of its exchange rate, rounding or fees; always check the amount shown before confirming payment.
+You choose the license amount. The minimum price for a perpetual license is **$5**. You can download and test the full application before paying. See [License, trial and payment](#license-trial-and-payment).
 
 There is no registration, subscription or cloud database. Your recipes and prices stay in your browser on your device. The application can run locally without installation or an internet connection.
 
@@ -25,7 +23,7 @@ The application is distributed as a single HTML file. Nothing needs to be instal
 
 The HTML file contains the application, all interface translations, styles and fonts used for PDF export. After downloading, it can work without an internet connection.
 
-Prefer not to download anything? Open the website: [ArgonCakeCalc website](https://argonstudio.github.io/ArgonCakeCalc/shop/). On a stable HTTPS address, the application can also prepare itself for offline use after the first load.
+Prefer not to download anything? Open the [ArgonCakeCalc website](https://argonstudio.github.io/ArgonCakeCalc/shop/). On a stable HTTPS address, the application can also prepare itself for offline use after the first load.
 
 The interface opens in English. You can switch to Russian, French, German, Norwegian Bokmål, Spanish, Italian, Simplified Chinese or Japanese directly in the application.
 
@@ -37,7 +35,7 @@ For developers: the program can be modified and rebuilt. See [DEVELOPMENT.md](DE
 ## What the application does
 
 - **Materials.** Maintain a catalogue of ingredients, decorations, packaging and consumables. For each item, enter the package price, quantity per package, unit, category and, when needed, density. Grams, kilograms, millilitres and litres are supported. Mass and volume are converted only when a density is known; pieces are never automatically converted into weight.
-- **Recipes and components.** Create recipes with a yield, preparation losses, instructions and ingredient lines. A component can be a material or another recipe: a filling can include a cream, and a cream can include a syrup. Nested recipes are expanded into their underlying materials, while repeated components are combined into one clear shopping list. When a material price changes, all dependent recipes and products are recalculated automatically.
+- **Recipes and components.** Create recipes with a yield, preparation losses, instructions and ingredient lines. A component can be a material or another recipe. Nested recipes are expanded into their underlying materials, while repeated components are combined into one shopping list. When a material price changes, dependent recipes and products are recalculated automatically.
 - **Product builder.** Assemble a finished product from cake layers, fillings, creams, soaks, coatings, decorations and packaging. Save products, duplicate them as templates and compare alternative selling prices without changing the saved calculation.
 - **Full cost.** Add labour, electricity, delivery expenses, packaging, other costs and a loss allowance. Then set a markup or target profit margin and, if needed, a minimum profit. Only the portion of a package actually used is included in the cost; package quantities in the shopping list are rounded up.
 - **Scaling.** Recalculate a recipe for a target yield or for the diameter and height of a round cake. Each ingredient line can scale proportionally, by surface area, remain fixed or be rounded up to whole pieces. Cake geometry is an auxiliary estimate, not an engineering calculation of structural strength or food safety.
@@ -45,7 +43,7 @@ For developers: the program can be modified and rebuilt. See [DEVELOPMENT.md](DE
 
 ## Your first calculation
 
-On first launch, you can start with an empty workspace or load a fictional demo. The demo quickly explains the workflow, but its prices are illustrative and do not represent actual market prices.
+On first launch, you can start with an empty workspace or load a fictional demo. The demo explains the workflow, but its prices are illustrative and do not represent actual market prices.
 
 1. Add the purchase prices you actually pay.
 2. Create a recipe and enter its yield and losses.
@@ -60,7 +58,7 @@ On first launch, you can start with an empty workspace or load a fictional demo.
 - Price by markup = full cost × (1 + markup % ÷ 100).
 - Price by target margin = full cost ÷ (1 − margin % ÷ 100).
 - The suggested price is rounded up to the precision of the selected currency.
-- Calculations are precise: intermediate results are not rounded in advance.
+- Intermediate calculation results are not rounded in advance.
 - Nested recipes are expanded into the quantities of their underlying materials.
 - In the shopping list, package quantities are rounded up; in the cost calculation, only the portion actually used is counted.
 - Selecting a currency changes its symbol and precision only. No exchange-rate conversion is performed.
@@ -71,25 +69,23 @@ Formulas and assumptions are documented in [the calculation rules](docs/CALCULAT
 
 Materials, recipes, products and settings are stored in the browser's IndexedDB, separately for each website address or file location. The interface language is stored in a small local setting. There is no account, analytics, hidden cloud synchronisation or server-side recipe database. Nothing is sent anywhere without an action you take.
 
-Export JSON backups regularly, and always do so before moving or renaming the HTML file. Clearing browser data, private browsing, changing the website address, moving the file or losing the device can make the local database inaccessible. Storage for a local file (`file://`) may behave differently in different browsers; for regular use, a stable HTTPS address is more reliable. Enabling persistent browser storage does not replace backups.
+Export JSON backups regularly, and always do so before moving or renaming the HTML file. Clearing browser data, private browsing, changing the website address, moving the file or losing the device can make the local database inaccessible. Storage for a local file (`file://`) may behave differently in different browsers; for regular use, a stable HTTPS address is more reliable. Persistent browser storage does not replace backups.
 
 ## Limitations
 
-PDF files are generated on your device, without opening a print dialog or uploading anything to a server. Latin, Cyrillic, Chinese and Japanese text is supported. The Chinese and Japanese fonts increase the application file size. Unsupported emoji and rare characters may appear as `?` in PDF files.
+PDF files are generated on your device, without opening a print dialog or uploading data to a server. Latin, Cyrillic, Chinese and Japanese text is supported. Chinese and Japanese fonts increase the application file size. Unsupported emoji and rare characters may appear as `?` in PDF files.
 
 The application does not include inventory management, tax accounting, exchange-rate conversion, order management, cloud accounts, synchronisation between devices or engineering calculations of cake safety. Check the results yourself before using them in production or quoting a price to a customer.
 
 ## License, trial and payment
 
-ArgonCakeCalc is distributed under the **ArgonCakeCalc Commercial Source-Available License, version 1.0**. The source code is publicly available for inspection, but public visibility does not grant permission to redistribute, transfer or publish modified versions for third parties. You may modify the application for your own personal use.
+ArgonCakeCalc is distributed under the **ArgonCakeCalc Commercial Source-Available License, version 1.1**. The source code is publicly available for inspection, but public visibility does not grant permission to redistribute, transfer or publish modified versions for third parties. You may modify the application for your own personal use.
 
 Before paying, you may download and use the full application free of charge for **one (1) month** to evaluate its features and decide whether it suits your needs. The application is available immediately; no activation key or account confirmation is required.
 
-After successful payment, the non-exclusive license is deemed granted immediately. You choose the license amount, starting at **$1 (equivalent to €0.89, NOK 9.24, CNY 6.67 or JPY 158 at current exchange rates)** or the equivalent amount shown by the payment provider. You can see the amount before confirming and make the decision voluntarily. Any amount you select, including an amount higher than you later expected, is treated as intentional and is not refundable merely because you change your mind or stop using the application.
+After successful payment, the non-exclusive license is deemed granted immediately. You choose the license amount, starting at **$5**. The payment provider may display the amount in another currency; check the amount shown before confirming payment.
 
-The local-currency equivalents shown in parentheses are based on reference rates checked on 3 November 2026. They are not a payment quote; the provider's displayed amount and terms apply at checkout.
-
-After the license has been granted, a refund is considered only in the event of a duplicate charge, a payment-system technical error or another case expressly required by applicable law. Send requests to `voit.ne@gmail.com`, including the payment date, amount, payer's e-mail address and Robokassa transaction ID.
+A selected payment amount is treated as intentional and is not refundable merely because you change your mind or stop using the application. After the license has been granted, a refund is considered only in the event of a duplicate charge, a payment-system technical error or another case expressly required by applicable law. Send requests to `voit.ne@gmail.com`, including the payment date, amount, payer's e-mail address and the payment reference supplied by Lava.top.
 
 The application is provided **“AS IS”**. The developer does not guarantee that it will meet particular expectations, business processes or a user's intended purpose and, to the maximum extent permitted by law, is not liable for damage to a business, revenue, profit, data, reputation or operations. You are responsible for checking the application and deciding whether it is suitable for your needs.
 
@@ -100,9 +96,9 @@ Read [LICENSE](LICENSE), [NOTICE](NOTICE), [ADDITIONAL_TERMS.md](ADDITIONAL_TERM
 - **Software product:** ArgonCakeCalc
 - **Payment purpose:** granting a non-exclusive right to use the application under a commercial license
 - **Support and enquiries:** `voit.ne@gmail.com`
-- **Payment page:** https://app.lava.top/products/fb5da3ad-1643-4d75-94ee-6698831ec056
+- **Payment page:** [Lava.top](https://app.lava.top/products/fb5da3ad-1643-4d75-94ee-6698831ec056)
 
-Payment is a license fee, not a donation. The full information block for Robokassa and regulatory authorities is in [docs/ROBOKASSA.md](docs/ROBOKASSA.md).
+Payment is a license fee, not a donation. The payment page is hosted by Lava.top; the license terms are in [LICENSE](LICENSE).
 
 ## Author
 
