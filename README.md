@@ -5,11 +5,11 @@
 **Know your real cost before you quote a price to a customer.**
 
 > **Live demo:** [https://argonstudio.github.io/ArgonCakeCalc/](https://argonstudio.github.io/ArgonCakeCalc/)  
-> **License payment:** **ROBOKASSA PAYMENT LINK TO BE ADDED**
+> **License payment:** https://app.lava.top/products/fb5da3ad-1643-4d75-94ee-6698831ec056
 
 ArgonCakeCalc is a costing tool for confectioners. Create recipes, maintain ingredient and supply lists, assemble finished products — including multi-tier cakes with a visual preview — and calculate costs and profit as you work. Export recipes and finished products to PDF.
 
-You choose the license price. The minimum price for a perpetual license is **$1 (equivalent to €0.89, NOK 9.24, CNY 6.67 or JPY 158 at current exchange rates)**. You can download and test the full application before paying. See [License, trial and payment](#license-trial-and-payment).
+You choose the license price. The minimum price for a perpetual license is **$5 (equivalent to €4.59, NOK 49.20, CNY 33.32 or JPY 798 at current exchange rates)**. You can download and test the full application before paying. See [License, trial and payment](#license-trial-and-payment).
 
 The local-currency equivalents in parentheses are based on reference rates checked on 3 November 2026. The payment provider may show a different amount because of its exchange rate, rounding or fees; always check the amount shown before confirming payment.
 
@@ -97,13 +97,10 @@ Read [LICENSE](LICENSE), [NOTICE](NOTICE), [ADDITIONAL_TERMS.md](ADDITIONAL_TERM
 
 ## Seller and support
 
-- **Seller / copyright holder:** self-employed individual Ivan Anatolyevich Voitkov
-- **Tax identification number (INN):** 862203800782
 - **Software product:** ArgonCakeCalc
 - **Payment purpose:** granting a non-exclusive right to use the application under a commercial license
 - **Support and enquiries:** `voit.ne@gmail.com`
-- **Payment page:** **ROBOKASSA PAYMENT LINK TO BE ADDED**
-- **Service website:** https://argonstudio.github.io/ArgonCakeCalc/shop/
+- **Payment page:** https://app.lava.top/products/fb5da3ad-1643-4d75-94ee-6698831ec056
 
 Payment is a license fee, not a donation. The full information block for Robokassa and regulatory authorities is in [docs/ROBOKASSA.md](docs/ROBOKASSA.md).
 
